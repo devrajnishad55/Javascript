@@ -1,0 +1,55 @@
+<!-- Write a program to take two number inputs from user to add the numbers and display them using function calling -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Addition</title>
+</head>
+<body>
+
+  <script>
+
+    function add(a,b)
+    {
+      var c = a + b;
+      document.write(a + " + " + b + " = " + c);
+    }
+
+    add(eval(prompt("Enter first number :")),eval(prompt("Enter second number :")));
+  </script>
+  
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+<!-- Write a program to take two number inputs from user and result the product by using function calling -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiply</title>
+</head>
+<body>
+  
+  <script>
+
+    function multi(a,b)
+    {
+      var c = a*b;
+      return c;
+    }
+
+    var m = multi(eval(prompt("Enter first number :")),eval(prompt("Enter second number :")));
+    document.write("The multiplication of the two numbers is " + m);
+    
+  </script>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------

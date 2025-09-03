@@ -1,0 +1,177 @@
+<!-- Write a program to take a number input from the user and return the sum of digits of the number -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sum of Digits of a Number</title>
+</head>
+<body>
+  
+  <script>
+    var num1 = eval(prompt("Enter a Number")),sum = 0, num2,temp;
+    temp = num1;
+    while(num1>0)
+    {
+      num2 = num1 % 10;
+      sum += num2;
+      num1 = parseInt(num1 / 10);
+    }
+    document.write("The entered number is :" + "<br>" + temp + "<br><br>");
+    document.write("The sum of digits of the number is " + "<br>" + sum);
+  </script>
+
+</body>
+</html>
+
+----------------------------------------------------------------------------------------------
+
+<!-- Write a program to take a number input from the user and reverse the order of digits in the number -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reverse of Number</title>
+</head>
+<body>
+  
+  <script>
+    var num1 = eval(prompt("Enter a Number")),sum=0,num2,temp;
+    temp = num1;
+    while(num1>0)
+    {
+      num2 = num1 % 10;
+      sum += String(num2);                // using string concatination property
+      num1 = parseInt(num1/10);
+    }
+    sum = parseInt(sum);                 // to change data type of the value back to number
+    document.write("The entered number is :"+ "<br>" + temp + "<br><br>");
+    document.write("The reverse of the number is :" + "<br>" + sum);
+
+  </script>
+
+</body>
+</html>
+
+------------------------------------------------------------------------------------------------
+
+<!-- Write a program to take a number from the user and check if it palindrome or not -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palindrome</title>
+</head>
+<body>
+  
+  <script>
+    var num1 = eval(prompt("Enter a number to check if it is a palindrome number or not")),sum=0,num2,temp;
+    temp = num1;
+    while(num1 > 0)
+    {
+      num2 = num1 % 10;
+      sum = sum + String(num2);
+      num1 = parseInt(num1 / 10);
+    }
+    sum = parseInt(sum);
+    document.write("A number is palindrome if reversing its digits results in the same number." + "<br>");
+    document.write("Enter number is " + temp + "<br>");
+    if (temp == sum)
+    {
+      document.write("Entered number is palindrome : " + sum);
+    }
+    else
+    {
+      document.write("Entered number is not palindrome : " + sum);
+    }
+  </script>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------
+
+<!-- Write a program to take a string input from the user and check if it is palindrome or not -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palindrome</title>
+</head>
+<body>
+  
+  <script>
+
+    var str = prompt("Enter a string to check if it is palindrome or not");
+
+    var temp = str.split("");                          //splits the string into array
+    var temp2 = temp.reverse();                        //reverse the order of elements in array
+    temp2 = temp2.join("");                            //join the elements of array
+
+    document.write("The entered string is : " + "<br>" + str + "<br><br>");
+
+    if (str == temp2)
+    {
+      document.write("Enter string is palindrome : " + "<br>" + temp2);
+    }
+    else
+    {
+      document.write("Enter string is not palindrome : " + "<br>" + temp2);
+    }
+
+  </script>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------
+
+<!-- Write a program to take a number input from the user and check if the number is an armstrong number or not -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Armstrong</title>
+</head>
+<body>
+  
+  <script>
+
+    var num1 = eval(prompt("Enter a number to check if it an armstrong number or not")),sum=0,num2,temp1,temp2;
+    temp1 = num1;
+    temp2 = num1.toString().length;
+    while(num1 > 0)
+    {
+      num2 = num1 % 10;
+      sum = sum + num2**temp2;
+      num1 = parseInt(num1 / 10);
+    }
+
+    document.write("A positive integer is called an Armstrong number (of order n) if :" + "<br>");
+    document.write("abcd... = a<sup>n</sup> + b<sup>n</sup> + c<sup>n</sup> + d<sup>n</sup> + ..." + "<br><br>");
+    document.write("The enter number is : " + "<br>" + temp1 + "<br><br>");
+
+    if (temp1 == sum)
+    {
+      document.write("The entered number is an armstrong number :" + "<br>" + sum);
+    }
+    else
+    {
+      document.write("The entered number is not an armstrong number :" + "<br>" + sum);
+    }
+
+  </script>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------

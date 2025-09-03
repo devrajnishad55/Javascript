@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Basics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.5s;
+        }
+        h2 {
+            color: #333;
+        }
+        .btn {
+            padding: 10px 15px;
+	    margin: 5px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        #result {
+            margin-top: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+            min-width: 300px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h2>JavaScript Functionalities</h2>
+    <h3>Date: <span id="date"></span></h3>
+    <h3>Time: <span id="clock"></span></h3>
+
+    <button class="btn" onclick="showScreenSize()">Screen Size</button>
+    <button class="btn" onclick="showMathFunctions()">Math Functions</button>
+    <button class="btn" onclick="showStringFunctions()">String Functions</button>
+    <button class="btn" onclick="showArrayFunctions()">Array Functions</button>
+    <button class="btn" onclick="changeBackground()">Change Background</button>
+    <button class="btn" onclick="checkPalindrome()">Check Palindrome</button>
+<button class="btn" onclick="generateRandomNumber()">Random Number</button>
+    <button class="btn" onclick="calculateFactorial()">Factorial</button>
+    <button class="btn" onclick="checkPrimeNumber()">Check Prime</button>
+
+    <div id="result">Results will appear here.</div>
+
+    <script>
+        function updateClock() {
+            let now = new Date();
+            document.getElementById("date").innerText = now.toLocaleDateString();
+            document.getElementById("clock").innerText = now.toLocaleTimeString();
+        }
+        setInterval(updateClock, 1000);
+
+        function showScreenSize() {
+            document.getElementById("result").innerHTML = 
+                Screen Height: ${window.screen.height}px <br> Screen Width: ${window.screen.width}px;
+        }
+
+        function showMathFunctions() {
+            document.getElementById("result").innerHTML = `
+                Square Root of 16: ${Math.sqrt(16)} <br>
+                3^3: ${Math.pow(3, 3)} <br>
+                Ceiling of 5.4: ${Math.ceil(5.6)} <br>
+                Floor of 5.8: ${Math.floor(5.8)} <br>
+                PI Value: ${Math.PI}
+            `;
+        }
+
+        function showStringFunctions() {
+            let text = "Hello JavaScript";
+            document.getElementById("result").innerHTML = `
+                Length: ${text.length} <br>
+Uppercase: ${text.toUpperCase()} <br>
+                Replace 'JavaScript' with 'World': ${text.replace("JavaScript", "World")} <br>
+                Slice (0,5): ${text.slice(0, 5)}
+            `;
+        }
+
+        function showArrayFunctions() {
+            let numbers = [5, 10, 15, 20, 25];
+            numbers.push(30);
+            numbers.shift(10);
+            numbers.unshift();
+			document.getElementById("result").innerHTML = `
+			
+                Sorted: ${numbers.sort()} <br>
+                Reversed: ${numbers.reverse()}
+				unshift:${numbers.unshift()}
+            `;
+        }
+
+        function changeBackground() {
+            let colors = ["red", "blue", "green", "yellow", "purple", "orange"];
+            document.body.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        }
+
+        function checkPalindrome() {
+            let str = prompt("Enter a string:").replace(/\s+/g, "").toLowerCase();
+            let reversed = str.split("").reverse().join("");
+            document.getElementById("result").innerText = 
+                (str === reversed) ? "Palindrome!" : "Not a Palindrome!";
+        }
+
+        function generateRandomNumber() {
+            let min = parseInt(prompt("Enter minimum value:"));
+            let max = parseInt(prompt("Enter maximum value:"));
+let randomNum = Math.floor(Math.random() * (max - min + 1)) + min;
+            document.getElementById("result").innerText = Random number: ${randomNum};
+        }
+
+        function calculateFactorial() {
+            let num = parseInt(prompt("Enter a number:"));
+            if (num < 0) return alert("Factorial of negative numbers is not defined!");
+            let fact = num === 0 ? 1 : [...Array(num).keys()].map(n => n + 1).reduce((a, b) => a * b);
+            document.getElementById("result").innerText = Factorial of ${num} is ${fact};
+        }
+
+        function checkPrimeNumber() {
+            let num = parseInt(prompt("Enter a number:"));
+            if (num < 2) return document.getElementById("result").innerText = ${num} is not a prime number.;
+            for (let i = 2; i < num; i++) {
+                if (num % i === 0) return document.getElementById("result").innerText = ${num} is not a prime number.;
+            }
+            document.getElementById("result").innerText = ${num} is a prime number.;
+        }
+    </script>
+</body>
+</html>
+
+
+### *Features Included:*
+1. *Clock & Date Update* – Displays real-time date and time.
+2. *Screen Size Detection* – Shows current screen width and height.
+3. *Math Functions* – Demonstrates sqrt, pow, ceil, floor, and PI.
+4. *String Functions* – Demonstrates length, toUpperCase, replace, and slice.
+5. *Array Functions* – Demonstrates push, shift, sort, and reverse.
+6. *Background Color Change* – Changes the background randomly.
+7. *Palindrome Checker* – Checks if user input is a palindrome.
+8. *Random Number Generator* – Generates a random number within a user-defined range.
+9. *Factorial Calculation* – Computes factorial using array and reduce().
+10. *Prime Number Check* – Determines if a number is prime.

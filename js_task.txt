@@ -1,0 +1,95 @@
+1) Write a program to display value of any varible accepted from user
+
+ <head>
+  <script>
+    function details()
+    {
+      var name = prompt("Enter Name");
+      var gender = prompt("Enter Gender (M/F)");
+      document.write("Name: " + name + "<br>");
+      document.write("Gender: " + gender + "<br>");
+    }
+  </script>
+ </head>
+
+ <body>
+  <script>
+    details();
+  </script>
+ </body>
+
+-----------------------------------------------------------------------------------------
+
+2) Write a program to print student details (Name,Rollno)
+
+<head>
+  <script>
+    var student_name = "Shashank";
+    var rollno = 22;
+  </script>
+</head>
+
+<body>
+  <script>
+    document.write("Student's Name: " + student_name + "<br>");
+    document.write("Roll no.: " + rollno + "<br>");
+  </script>
+</body>
+
+-----------------------------------------------------------------------------------------
+
+3) Write a program for Employees to print Emp_name, Emp_id and Salary
+
+<head>
+  <script>
+    function emp()
+    {
+      var emp_id = 1;
+      var emp_name = "Shashank";
+      var salary = 99000;
+      document.write("Emp_ID: " + emp_id + "<br>");
+      document.write("Emp_Name: " + emp_name + "<br>");
+      document.write("Salary: " + salary + "<br>");
+    }
+  </script>
+</head>
+
+<body>
+    <input type="submit" value="Employee's Details" onclick="emp()">
+</body>
+
+----------------------------------------------------------------------------------------
+
+4) Write a program to find student's average marks of 5 subjects, accept marks from user
+
+<head>
+  <script>
+    function marks()
+    {
+      var s1 = eval(prompt("Enter marks for subject 1"));
+      var s2 = eval(prompt("Enter marks for subject 2"));
+      var s3 = eval(prompt("Enter marks for subject 3"));
+      var s4 = eval(prompt("Enter marks for subject 4"));
+      var s5 = eval(prompt("Enter marks for subject 5"));
+      var sum = s1 + s2 + s3 + s4 + s5;
+      var avg = sum/5;
+      document.write("Subject 1: " + s1 + "<br>");
+      document.write("Subject 2: " + s2 + "<br>");
+      document.write("Subject 3: " + s3 + "<br>");
+      document.write("Subject 4: " + s4 + "<br>");
+      document.write("Subject 5: " + s5 + "<br>");
+      document.write("Subject total: " + sum + "<br>");
+      document.write("Average mark of Subjects: " + avg + "<br>");
+    }
+  </script>
+</head>
+
+<body>
+  <script>
+    marks();
+  </script>
+</body>
+
+-------------------------------------------------------------------------------------------
+
+

@@ -1,0 +1,156 @@
+## *🔹 First Lecture: Introduction to JavaScript*
+
+---
+
+## *1 ⃣ What is JavaScript? (Simple Explanation)*
+- JavaScript is a *programming language* used to *make websites interactive*.  
+- HTML = *Structure* 🏗  
+- CSS = *Design* 🎨  
+- JavaScript = *Interaction* 🖱  
+
+👉 *Example:*  
+- A *button click* changing colors.  
+- A *popup message* appearing.  
+- A *form validating user input*.  
+
+---
+
+## *2 ⃣ Why Learn JavaScript?*
+✅ *Runs in the Browser* – No need to install anything.  
+✅ *Used Everywhere* – Websites, Mobile Apps, Games, and even AI.  
+✅ *Easy to Start* – Simple syntax for beginners.  
+
+---
+
+## *3 ⃣ Setting Up JavaScript (How to Use It?)*
+There are *three ways* to write JavaScript:
+
+### *A. Inline JavaScript (Inside HTML)*
+
+<button onclick="alert('Hello, JavaScript!')">Click Me</button>
+
+### **B. Internal JavaScript (Inside <script> Tag)**
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First JS</title>
+</head>
+<body>
+    <script>
+        alert("Welcome to JavaScript!");
+    </script>
+</body>
+</html>
+
+### **C. External JavaScript (Using .js File)**
+1. Create a file *script.js*  
+2. Write:
+
+   console.log("Hello, Console!");
+
+3. Link it in HTML:  
+  
+  <script src="script.js"></script>
+
+---
+
+## *4 ⃣ Writing the First JavaScript Program*
+- Open *Chrome Developer Console*:  
+  - *Windows:* Press Ctrl + Shift + J  
+  - *Mac:* Press Cmd + Option + J  
+- Type:
+  
+  console.log("Hello, World!");
+  
+
+---
+
+## **5 ⃣ Understanding alert(), console.log(), and document.write()**
+| Method          | Purpose                     | Example |
+|----------------|----------------------------|---------|
+| alert()      | Shows a popup message       | alert("Hello!"); |
+| console.log() | Prints to the console      | console.log("Test"); |
+| document.write() | Writes on the webpage  | document.write("Welcome!"); |
+
+📌 *Exercise:* Try all three and see the difference.
+
+---
+
+## *6 ⃣ Variables in JavaScript (Brief Intro)*
+- Used to store *data*.
+- Three ways to declare:
+  
+  var name = "Devraj"; // Old way
+  let age = 25; // Preferred for variables
+  const country = "India"; // Constant value
+  
+- console.log(name); → Output: Devraj
+
+---
+
+## *🔚 Summary of First Lecture*
+✔ JavaScript is a *powerful scripting language* for web pages.  
+✔ Can be written **inside HTML or in a separate .js file**.  
+✔ Basic commands: alert(), console.log(), document.write().  
+✔ Introduced **variables (var, let, const).  
+
+---
+
+
+
+## *📝 Homework (Practice Questions)*
+1 ⃣ Write a JavaScript code that displays a *welcome alert*.  
+2 ⃣ Use console.log() to print *your age*.  
+3 ⃣ Try using document.write() to display *your favorite color*.
+
+
+
+
+
+****Take a user input :-****
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function employe()
+        {
+            var Name,Age,Department,Salary,Expriance,Graduation;
+
+            Name=prompt("Enter Your Name");
+            Age=prompt("Enter Your Age");
+            Department=prompt("Enter Your Department");
+            Salary=prompt("Enter Your Salary");
+            Expriance=prompt("How Many Years of Expriance");
+            Graduation=prompt("Enter Your College Name");
+
+            document.write("<h1>\t\t-------------------Your Details-----------------\n</h1>");
+            document.write("<table border='1' cellspacing='0' cellpadding='10' style='border-collapse: collapse; width: 50%; text-align: center;'<br>");
+            document.write("<tr><th>Filds</th><th>Your Details</th></tr>");
+            document.write("<tr><td><strong>Name</strong></td><td>" +Name+"</td></tr>");
+            document.write("<tr><td><strong>Age</strong></td><td>" +Age+"</td></tr>");
+            document.write("<tr><td><strong>Department</strong></td><td>" +Department+"</td></tr>");
+            document.write("<tr><td><strong>Salary</strong></td><td>" +Salary+"</td></tr>");
+            document.write("<tr><td><strong>Expriance</strong></td><td>" +Expriance+"</td></tr>");
+            document.write("<tr><td><strong>Graduation</strong></td><td>" +Graduation+"</td></tr>");
+            document.write("Thanks For Visiting....");
+            document.write("/table");
+
+            document.write("<br><button onclick='logout()' style='cursor: pointer'>Logout</button>")
+
+        }
+
+        function logout() {
+                location.reload();
+        }
+
+    </script>
+</head>
+<body>
+    <input type="submit" value="submit" onclick="employe()">
+</body>
+</html>

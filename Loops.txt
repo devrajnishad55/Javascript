@@ -1,0 +1,189 @@
+# **JavaScript Lecture 4: Loops **  
+
+## **1. Introduction to Loops**  
+Loops help us **repeat tasks** without writing the same code multiple times.
+
+**Why use loops?**  
+- Imagine you want to **print numbers from 1 to 100**.  
+- Instead of writing `console.log(1); console.log(2); … console.log(100);`, we use a **loop**!  
+
+---
+
+## **2. Types of Loops in JavaScript**  
+
+| Loop Type | Used When |
+|-----------|------------|
+| `for` loop | We **know** how many times to repeat |
+| `while` loop | We repeat **until** a condition becomes false |
+| `do-while` loop | We repeat **at least once**, then check a condition |
+
+---
+
+## **3. for Loop (When You Know How Many Times to Repeat)**  
+### **Example 1: Printing Numbers 1 to 10**  
+
+for (var i = 1; i <= 10; i++) {
+    console.log(i);
+}
+
+**Explanation:**  
+1. Start with `i = 1`  
+2. **Run while `i <= 10`**  
+3. Increase `i` after each loop  
+
+**Real-World Example: ATM Machine**  
+A bank **prints 5 mini-statements** when a customer requests them.  
+
+for (var i = 1; i <= 5; i++) {
+    console.log("Printing mini-statement " + i);
+}
+
+---
+
+## **4. while Loop (When We Don’t Know How Many Times to Repeat)**  
+The `while` loop **runs until a condition becomes false**.
+
+### **Example 2: Counting Down Until Water Tank is Empty**  
+
+var waterLevel = 10; // Water tank starts full
+
+while (waterLevel > 0) {
+    console.log("Water remaining: " + waterLevel + " liters");
+    waterLevel--; // Decrease water level
+}
+
+
+ **Explanation:**  
+1. If the **water level is above 0**, keep draining  
+2. Stop when **water level = 0**  
+
+**Real-World Example: Battery Warning in a Phone**  
+If the battery is below 20%, show a **low battery alert**.  
+
+var battery = 15;
+
+while (battery < 20) {
+    console.log("Battery low! Please charge.");
+    battery += 5; // Assume the phone saves power and gains 5% charge
+}
+
+---
+
+## **5. do-while Loop (Runs At Least Once, Then Checks Condition)**  
+The `do-while` loop **always runs once, even if the condition is false**.
+
+### **Example 3: Asking for a Correct Password**  
+
+var correctPassword = "1234";
+var enteredPassword;
+
+do {
+    enteredPassword = prompt("Enter your password:"); 
+} while (enteredPassword !== correctPassword);
+
+console.log("Access Granted!");
+
+**Explanation:**  
+1. **First time:** Always ask for input  
+2. **Next times:** If incorrect, keep asking  
+3. **Stops when password is correct**  
+
+**Real-World Example: CAPTCHA Verification**  
+A website asks users to solve a **CAPTCHA** until they get it right.
+
+---
+
+## **6. Nested Loops (Loop Inside Another Loop)**  
+A **nested loop** is a loop **inside another loop**.
+
+### **Example 4: Printing a Star Pattern**  
+
+for (var i = 1; i <= 5; i++) { 
+    var row = "";
+    for (var j = 1; j <= i; j++) { 
+        row += "* ";
+    }
+    console.log(row);
+}
+
+**Output:**  
+*
+* *  
+* * *  
+* * * *  
+* * * * *  
+
+ **Real-World Example: Timetable Generator**  
+
+ A school **prints a weekly timetable** where each day has **5 periods**.  
+for (var day = 1; day <= 5; day++) {
+    console.log("Day " + day + ":");
+    for (var period = 1; period <= 5; period++) {
+        console.log("   Period " + period);
+    }
+}
+
+**Explanation:**  
+1. **Outer loop** runs for **5 days**  
+2. **Inner loop** runs for **5 periods per day**  
+
+---
+
+## **7. Breaking Out of Loops (break & continue)**  
+
+**`break` stops the loop completely**  
+**`continue` skips the current iteration but keeps the loop going**  
+
+### **Example 5: Stop the loop when a winning lottery number is found**  
+
+var numbers = [10, 23, 45, 33, 99, 12]; 
+
+for (var i = 0; i < numbers.length; i++) {
+    if (numbers[i] == 99) { 
+        console.log("🎉 You found the winning number:", numbers[i]);  
+        break; // Stop the loop
+    }
+}
+**Explanation:**  
+1. The loop **stops** as soon as **99 is found**.  
+
+**Real-World Example: Finding a Specific Contact in Your Phone**  
+**If you find a contact**, stop searching.  
+
+---
+
+### **Example 6: Skip Sundays While Printing Working Days**  
+
+for (var day = 1; day <= 7; day++) {
+    if (day == 7) { 
+        console.log("Skipping Sunday - Holiday!");
+        continue; // Skip Sunday and go to the next iteration
+    }
+    console.log("Working Day: " + day);
+}
+
+**Explanation:**  
+1. **When it’s Sunday (`day == 7`)**, **skip printing**  
+2. **Continue with Monday-Saturday**  
+
+
+**Real-World Example: Skipping Holidays in an Attendance System**  
+ **A company marks attendance, but skips holidays**.  
+
+---
+
+## **8. Conclusion**
+`for` loop - When **we know** how many times to repeat  
+`while` loop - When **we don’t know** how many times to repeat  
+`do-while` loop - **Always runs at least once**  
+ **Nested loops** - Used in patterns and timetables  
+ `break` stops the loop, `continue` skips an iteration  
+
+---
+
+##  Homework for Students**
+1️ Write a loop that prints **even numbers from 2 to 20**.  
+2 Create a **bank deposit system** that allows the user to **deposit money until they reach $500**.  
+3 ️Use a **nested loop** to print a **multiplication table (1 to 5)**.
+
+

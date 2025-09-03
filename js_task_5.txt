@@ -1,0 +1,73 @@
+<!-- Write a program to display the following pattern:
+
+5 5 5 5 5
+4 4 4 4
+3 3 3
+2 2
+1 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pattern</title>
+</head>
+<body>
+  
+  <script>
+    var i,j;
+    var num = eval(prompt("Enter the number for pattern:"));
+    for (i = num; i >= 1; i--)
+    {
+      for (j = 1 ; j <= i ; j++)
+      {
+        document.write(i + " ");
+      }
+      document.write("<br>");
+    }
+  </script>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------
+
+<!-- Write a program to make a number pattern as below:
+
+12345
+ 2345
+  345
+   45
+    5 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pattern</title>
+</head>
+<body>
+  
+  <script>
+    var i,j,k;
+    var num = eval(prompt("Enter a number pattern value:"));
+    for (i = 1; i <= num; i++)
+    {
+      for (j = 1; j <= i-1; j++)    //For space
+      {
+        document.write("&nbsp ");
+      }
+      for (k = i; k <= num;k++)      //For number
+      {
+        document.write(k);
+      }
+      document.write("<br>");
+    }
+  </script>
+
+</body>
+</html>
+
+---------------------------------------------------------------------------------------------

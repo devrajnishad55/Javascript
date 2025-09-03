@@ -1,0 +1,89 @@
+<!-- Write a program to take two numbers from user and perform arithmatic operation and display the result -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+</head>
+<body>
+  
+  <script>
+    var num1 = eval(prompt("Enter first number:"));
+    var num2 = eval(prompt("Enter second number:"));
+    var num3;
+    var n = eval(prompt("Enter the arithmatic operation:\n1)Addition\n2)Subtraction\n3)Multiplication\n4)Division"));
+    switch(n)
+    {
+      case 1:
+       num3 = num1 + num2;
+       document.write(num1 +" + " + num2 + " = " + num3);
+       break;
+      case 2:
+       num3 = num1 - num2;
+       document.write(num1 +" - " + num2 + " = " + num3);
+       break;
+      case 3:
+       num3 = num1 * num2;
+       document.write(num1 +" X " + num2 + " = " + num3);
+       break;
+      case 4:
+       num3 = num1 / num2;
+       document.write(num1 +" / " + num2 + " = " + num3);
+       break;
+      default:
+       document.write("Invalid Input");
+       break;
+    }
+  </script>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------
+
+Alternate code:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+    var num1 = eval(prompt("Enter first number:"));
+    var num2 = eval(prompt("Enter second number:"));
+    var num3;
+    var n = prompt("Enter the arithmatic operation:\n+\n-\n*\n/");
+    switch(n)
+    {
+      case "+":
+       num3 = num1 + num2;
+       document.write(num1 +" + " + num2 + " = " + num3);
+       break;
+      case "-":
+       num3 = num1 - num2;
+       document.write(num1 +" - " + num2 + " = " + num3);
+       break;
+      case "*":
+       num3 = num1 * num2;
+       document.write(num1 +" X " + num2 + " = " + num3);
+       break;
+      case "/":
+       num3 = num1 / num2;
+       document.write(num1 +" / " + num2 + " = " + num3);
+       break;
+      default:
+       document.write("Invalid Input");
+       break;
+    }
+  </script>
+
+</body>
+</html>
+
+-----------------------------------------------------------------------------------------------

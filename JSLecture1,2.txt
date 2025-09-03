@@ -1,0 +1,166 @@
+**JavaScript Lecture 1 & 2**   
+
+
+# **Lecture 1: Data Types and Variables in JavaScript**  
+
+## **1. Introduction to Variables**  
+### **What is a Variable?**  
+A variable is used to store information that can be changed or used later.  
+
+### **Real-World Examples**  
+- A school register stores students' names.  
+- A calculator stores numbers temporarily.  
+- A bank account stores the account balance.  
+
+### **How to Declare Variables in JavaScript**  
+There are three ways to declare variables:  
+- **var** – Old method, not recommended.  
+- **let** – Modern and recommended.  
+- **const** – Used when the value should not change.  
+
+**Example**  
+-- js
+var studentName = "John"; // Old method  
+let age = 20; // Modern method  
+const pi = 3.14; // Constant value  
+
+
+---
+
+## **2. JavaScript Data Types**  
+JavaScript has six main data types:  
+
+1. **String** – Represents text, written inside quotes.  
+2. **Number** – Represents numbers, including decimals.  
+3. **Boolean** – Represents either true or false.  
+4. **Undefined** – A variable declared but not given a value.  
+5. **Null** – Represents an empty value.  
+6. **Object** – Represents multiple values in a structured way.  
+
+### **Example**  
+-- js
+let playerName = "Ronaldo"; // String - Player's name  
+let score = 50; // Number - Score in a game  
+let isGoalScored = true; // Boolean - Did the player score?  
+let city; // Undefined - User has not entered city  
+let discount = null; // Null - No discount applied  
+let car = { brand: "Toyota", model: "Camry", year: 2022 }; // Object  
+
+
+---
+
+## **3. Rules for Naming Variables**  
+1. Variable names must start with a letter, underscore, or dollar sign.  
+2. Use camelCase (example: studentName, totalMarks).  
+3. Do not use JavaScript keywords like var, let, or function.  
+
+**Invalid Examples**  
+-- js
+let 1player = "Messi"; // Cannot start with a number  
+let student name = "John"; // No spaces  
+let let = "reserved"; // Reserved keyword  
+
+
+---
+
+## **4. Quick Exercise**  
+What will be the output of the following?  
+-- js
+let x = "5";  
+let y = 5;
+console.log(x == y);  // ?  
+console.log(x === y); // ?  
+  
+**Hint**:  
+- Double equal checks only value.  
+- Triple equal checks value and type.  
+
+---
+
+# **Lecture 2: Operators in JavaScript**  
+### **Objective**  
+Learn different types of operators and how they apply in real life.
+
+---
+
+## **1. Arithmetic Operators**  
+Used for mathematical calculations.  
+
+**Example: Shopping Cart Calculation**  
+-- js
+let itemPrice = 500;  
+let discount = 50;  
+let totalPrice = itemPrice - discount;  
+console.log(totalPrice); // Output: 450  
+
+### **Other Arithmetic Operators**  
+- Addition: 10 plus 5 gives 15  
+- Subtraction: 10 minus 5 gives 5  
+- Multiplication: 10 times 5 gives 50  
+- Division: 10 divided by 5 gives 2  
+- Modulus: 10 divided by 3 leaves remainder 1  
+
+---
+
+## **2. Comparison Operators**  
+Used to compare values.  
+
+**Example: Pass or Fail in an Exam**  
+-- js
+let marks = 75;  
+let passingMarks = 50;  
+console.log(marks > passingMarks); // Output: true  
+  
+
+### **Other Comparison Operators**  
+- Greater than: 10 greater than 5 is true  
+- Less than: 10 less than 5 is false  
+- Double equal: 10 equals "10" is true  
+- Triple equal: 10 equals "10" is false  
+
+
+## **3. Logical Operators**  
+Used to check multiple conditions.  
+
+**Example: Discount Eligibility**  
+
+-- js
+let age = 65;  
+let isMember = false;  
+let discount = age > 60 || isMember;
+console.log(discount); // Output: true  
+  
+
+### **Other Logical Operators**  
+- AND operator: True and False gives False  
+- OR operator: True or False gives True  
+- NOT operator: Not True gives False  
+
+---
+
+## **4. Assignment Operators**  
+Used to assign values to variables.  
+
+**Example: Updating Bank Account Balance**  
+-- js
+let balance = 1000;  
+balance += 500; // Deposited 500  
+console.log(balance); // Output: 1500  
+  
+
+### **Other Assignment Operators**  
+- x plus equals 5 means x becomes x plus 5   
+- x minus equals 5 means x becomes x minus 5    
+
+---
+
+## **Quick Exercises**  
+1. Write a program to check if a person is eligible for a driving license (age 18 or above).  
+2. If a student scores more than 90, print "Excellent". If more than 50, print "Good". Otherwise, print "Try Harder".  
+3. A shop gives a discount if a user is a member or has spent more than 100 dollars. Write a program to check eligibility.  
+
+---
+
+## **Summary**  
+- **Lecture 1:** Variables store data, and JavaScript has six main data types.  
+- **Lecture 2:** Operators help perform calculations, comparisons, and logical checks.  

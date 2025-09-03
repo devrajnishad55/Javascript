@@ -1,0 +1,74 @@
+<!-- Write a program to create an employee details function using default constructor -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Default Constructor</title>
+</head>
+<body>
+  
+  <script>
+
+    function empDetails()
+    {
+      this.empName = prompt("Enter Employee Name");
+      this.empId = prompt("Enter Employee ID");
+      this.salary = prompt("Enter Employee Salary");
+    }
+
+    function show()
+    {
+      var display = new empDetails();
+      alert("Employee Name : " + display.empName);
+      alert("Employee ID : " + display.empId);
+      alert("Employee Salary : " + display.salary);  
+    }
+
+  </script>
+
+  <input type="button" value="Employee Details" onclick="show()">
+
+</body>
+</html>
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+<!-- Write a program to get student details using parameterized constructor -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parameterized Constructor</title>
+</head>
+<body>
+  
+  <script>
+
+    function studentDetails(name,id,subject)
+    {
+      this.studentName = name;
+      this.rollNo = id;
+      this.subject = subject;  
+    }
+
+    function display()
+    {
+      var d = new studentDetails(prompt("Enter Name"),eval(prompt("Enter ID")),prompt("Enter Subject"));
+      alert("Student's Name : " + d.studentName);
+      alert("Student's Roll no. : " + d.rollNo);
+      alert("Subject : " + d.subject);
+    }
+
+  </script>
+
+  <input type="button" value="Student Details" onclick="display()">
+
+</body>
+</html>
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
